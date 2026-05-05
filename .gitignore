@@ -1,0 +1,5 @@
+whisper.cpp/
+llama.cpp/
+recordings/
+__pycache__/
+telegram_bot_cui-main/
